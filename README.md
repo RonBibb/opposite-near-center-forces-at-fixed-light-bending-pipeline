@@ -1,6 +1,6 @@
 # Opposite near-center forces at fixed light bending
 
-Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. The two-wall stiffness map is in `manuscript/`. The benchmark and stiffness computations test the static, first-order response.
+Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. Read the [preprint](manuscript/paper-g-preprint.pdf) or inspect its [two-wall stiffness map](manuscript/two-wall-curvature-map.pdf). The benchmark and stiffness computations test the static, first-order response.
 
 ## Reproduce the numerical certificates
 
@@ -21,3 +21,5 @@ The replay uses two worker processes. It recomputes the stiffness sweep and both
 - `data/certified_linux.json` is the original stiffness receipt. It retains the hashes of the original implementation, benchmark files, historical manuscript snapshot, and proof note.
 - The public stiffness program uses the same numerical calculation. It reads the public benchmark receipt at its new location and hashes that input and the public implementation. The original program hashed the manuscript and proof note for provenance only. Runtime metadata and the stiffness program’s provenance fields are excluded from numerical comparisons. SHA256SUMS authenticates the distributed file bytes against the manifest in this Git revision.
 - `src/central.py` and both saved benchmark receipts are the original files. [Benchmark derivation](docs/benchmark.md) and [prior-art comparisons](docs/literature-comparison.md).
+
+On 4 December 2026 a fresh Linux clone of code revision `79955b21d6cd6822d4c0534fa1292d4ac2f49d5e` passed the manifest check and all three replays. The 38 stiffness points, eight stiffness controls, and both central-response benchmark records matched the saved scientific values.

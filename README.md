@@ -2,6 +2,8 @@
 
 Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. Read the [preprint](manuscript/paper-g-preprint.pdf) or inspect its [two-wall stiffness map](manuscript/two-wall-curvature-map.pdf). The benchmark and stiffness computations test the static, first-order response.
 
+Preprint DOI [10.5281/zenodo.24831043](https://doi.org/10.5281/zenodo.24831043).
+
 ## Reproduce the numerical certificates
 
 From the repository root on Linux, use Python 3.14 and a fresh output directory. The reference environment used Python 3.14.4, python-flint 0.9.0 (FLINT 3.6.0), and mpmath 1.3.0.

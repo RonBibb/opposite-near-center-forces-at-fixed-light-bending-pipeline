@@ -1,0 +1,23 @@
+# Opposite near-center forces at fixed light bending
+
+Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. The two-wall stiffness map is in `manuscript/`. The benchmark and stiffness computations test the static, first-order response.
+
+## Reproduce the numerical certificates
+
+From the repository root on Linux, use Python 3.14 and a fresh output directory. The reference environment used Python 3.14.4, python-flint 0.9.0 (FLINT 3.6.0), and mpmath 1.3.0.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+sha256sum -c SHA256SUMS
+bash replay.sh replay-output
+```
+
+The replay uses two worker processes. It recomputes the stiffness sweep and both independent central-response benchmarks, then compares every scientific field with the saved JSON, including every point, interval endpoint, and control. A mismatch produces a nonzero exit status. The certified equal-stiffness bracket is 2.405 < D* < 2.440. The fixed-receiving-wall corollary is analytic and has a separate proof in the article.
+
+## Data and provenance
+
+- `data/certified_linux.json` is the original stiffness receipt. It retains the hashes of the original implementation, benchmark files, historical manuscript snapshot, and proof note.
+- The public stiffness program uses the same numerical calculation. It reads the public benchmark receipt at its new location and hashes that input and the public implementation. The original program hashed the manuscript and proof note for provenance only. Runtime metadata and the stiffness program’s provenance fields are excluded from numerical comparisons. SHA256SUMS authenticates the distributed file bytes against the manifest in this Git revision.
+- `src/central.py` and both saved benchmark receipts are the original files. [Benchmark derivation](docs/benchmark.md) and [prior-art comparisons](docs/literature-comparison.md).

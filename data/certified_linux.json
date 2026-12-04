@@ -1,0 +1,1094 @@
+{
+  "status": "PASS",
+  "controls": {
+    "strict_opposite_bracket_signs": true,
+    "convexity_question_resolved": true,
+    "threshold_sign_consistent_with_bracket": true,
+    "positive_inward_lensing_slope": true,
+    "D100_enclosed_within_prior_tensor_force_interval": true,
+    "D100_enclosed_within_prior_scalar_force_interval": true,
+    "D100_enclosed_within_prior_central_acceleration_interval": true,
+    "D100_enclosed_within_prior_central_inward_lensing_interval": true
+  },
+  "platform": "Linux-7.0.0-44-generic-aarch64-with-glibc2.43",
+  "hostname": "mac-studio-linux-research",
+  "python": "3.14.4",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "precision_bits": 120,
+  "cpu_affinity": [
+    8,
+    9
+  ],
+  "workers": 2,
+  "y_cells": 1024,
+  "momentum_grid": [
+    [
+      "0.005",
+      "0.1",
+      570
+    ],
+    [
+      "0.1",
+      "1",
+      1350
+    ],
+    [
+      "1",
+      "4",
+      2250
+    ],
+    [
+      "4",
+      "12",
+      2400
+    ],
+    [
+      "12",
+      "32",
+      1200
+    ],
+    [
+      "32",
+      "160",
+      768
+    ]
+  ],
+  "momentum_points": 8539,
+  "scalar_IR_cross_resolvent_upper_bound": "0.0044635343413841542016078",
+  "tail_upper_bounds": {
+    "scalar_force": {
+      "infrared": "1.8598059755767309173366E-10",
+      "ultraviolet": "7.8001998125696839164997E-17"
+    },
+    "tensor_force": {
+      "infrared": "2.0833333333333333333334E-10",
+      "ultraviolet": "3.5495235341657967750657E-63"
+    },
+    "tensor_lensing": {
+      "infrared": "6.2500000000000000000001E-8",
+      "ultraviolet": "2.2044784495369671481855E-65"
+    }
+  },
+  "s": {
+    "lower": "0.59811360174547666301544",
+    "upper": "0.59811360174547666301545"
+  },
+  "tensor_force_moment": {
+    "lower": "0.00022427742610386192043470",
+    "upper": "0.00022527882241731804743218"
+  },
+  "tensor_lensing_moment": {
+    "lower": "0.00026355568842179425253720",
+    "upper": "0.00026536590998394218204804"
+  },
+  "inward_lensing_slope_per_energy": {
+    "lower": "0.000020973095217868831241503",
+    "upper": "0.000021117148236271532368847"
+  },
+  "bare_convexity_threshold": "2.8214393721220788",
+  "convexity_finding": "outward_for_all_strictly_positive_bare_curvatures",
+  "strict_D_star_bracket": {
+    "lower": "2.405",
+    "upper": "2.44"
+  },
+  "bracket_width": "0.035",
+  "points": [
+    {
+      "D": "0.5",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-2.3214393721220788000001",
+        "upper": "-2.3214393721220787999999"
+      },
+      "bare_right_curvature": {
+        "lower": "3.3214393721220787999999",
+        "upper": "3.3214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00014887010721591312576003",
+        "upper": "0.00014978279253657094288413"
+      },
+      "central_force_difference": {
+        "lower": "0.00065507748214512342979446",
+        "upper": "0.00065958386004351790557280"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-0.0000020691541102735300228233",
+        "upper": "-0.0000020550173118749626155477"
+      }
+    },
+    {
+      "D": "1",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-1.8214393721220788000001",
+        "upper": "-1.8214393721220787999999"
+      },
+      "bare_right_curvature": {
+        "lower": "3.8214393721220787999999",
+        "upper": "3.8214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00033191363744917019212440",
+        "upper": "0.00033395955856021956810888"
+      },
+      "central_force_difference": {
+        "lower": "0.00047090071612450908117690",
+        "upper": "0.00047654032980722656260124"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-0.0000014949355815474518749398",
+        "upper": "-0.0000014772437637589064252097"
+      }
+    },
+    {
+      "D": "2",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.82143937212207880000001",
+        "upper": "-0.82143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "4.8214393721220787999999",
+        "upper": "4.8214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00067425804158277322566649",
+        "upper": "0.00067857612988989503069974"
+      },
+      "central_force_difference": {
+        "lower": "0.00012628414478523632409208",
+        "upper": "0.00013419592568322082355311"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-4.2098066366236253088573E-7",
+        "upper": "-3.9616092850636164257593E-7"
+      }
+    },
+    {
+      "D": "2.3",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.52143937212207880000001",
+        "upper": "-0.52143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.1214393721220787999999",
+        "upper": "5.1214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00076740714058337418892581",
+        "upper": "0.00077237544578737292872167"
+      },
+      "central_force_difference": {
+        "lower": "0.000032484828891142936921869",
+        "upper": "0.000041046826679235349442070"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-1.2876635613334741492509E-7",
+        "upper": "-1.0190685439948055091008E-7"
+      }
+    },
+    {
+      "D": "2.35",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.47143937212207880000001",
+        "upper": "-0.47143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.1714393721220787999999",
+        "upper": "5.1714393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00078249879084550131979509",
+        "upper": "0.00078757366350401386899206"
+      },
+      "central_force_difference": {
+        "lower": "0.000017286611174106559002277",
+        "upper": "0.000025955176417503656221991"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-8.1422944386844164910145E-8",
+        "upper": "-5.4229135071359735320584E-8"
+      }
+    },
+    {
+      "D": "2.36",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.46143937212207880000001",
+        "upper": "-0.46143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.1814393721220787999999",
+        "upper": "5.1814393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00078550247004465662603042",
+        "upper": "0.00079059859293952899465948"
+      },
+      "central_force_difference": {
+        "lower": "0.000014261681734655872319972",
+        "upper": "0.000022951497222283911001551"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-7.2000222672841118765064E-8",
+        "upper": "-4.4739750126865374113549E-8"
+      }
+    },
+    {
+      "D": "2.37",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.45143937212207880000001",
+        "upper": "-0.45143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.1914393721220787999999",
+        "upper": "5.1914393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00078850128060041137442595",
+        "upper": "0.00079361863257333605641794"
+      },
+      "central_force_difference": {
+        "lower": "0.000011241642104846259337535",
+        "upper": "0.000019952686662531713829993"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-6.2592774241476689667252E-8",
+        "upper": "-3.5265704745324200075629E-8"
+      }
+    },
+    {
+      "D": "2.38",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.44143937212207880000001",
+        "upper": "-0.44143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2014393721220787999999",
+        "upper": "5.2014393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079149522907390414221422",
+        "upper": "0.00079663378893688004250408"
+      },
+      "central_force_difference": {
+        "lower": "0.0000082264857454913646779854",
+        "upper": "0.000016958738184849854615135"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-5.3200578276069165895024E-8",
+        "upper": "-2.5806978665166013797716E-8"
+      }
+    },
+    {
+      "D": "2.385",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.43643937212207880000001",
+        "upper": "-0.43643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2064393721220787999999",
+        "upper": "5.2064393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079299038209892175364279",
+        "upper": "0.00079813953795238177394057"
+      },
+      "central_force_difference": {
+        "lower": "0.0000067207367267473272832426",
+        "upper": "0.000015463585163074549144818"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-4.8510193667583578758241E-8",
+        "upper": "-2.1083353701767393317823E-8"
+      }
+    },
+    {
+      "D": "2.39",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.43143937212207880000001",
+        "upper": "-0.43143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2114393721220787999999",
+        "upper": "5.2114393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079448432209471504993140",
+        "upper": "0.00079964406863091714689667"
+      },
+      "central_force_difference": {
+        "lower": "0.0000052162060414230310838438",
+        "upper": "0.000013969645174070176099498"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-4.3823614348514894345499E-8",
+        "upper": "-1.6363550903175649864351E-8"
+      }
+    },
+    {
+      "D": "2.395",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.42643937212207880000001",
+        "upper": "-0.42643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2164393721220787999999",
+        "upper": "5.2164393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079597704990038200863059",
+        "upper": "0.00080114738180811482379084"
+      },
+      "central_force_difference": {
+        "lower": "0.0000037128928734714381681027",
+        "upper": "0.000012476917359157133421882"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-3.9140837765350156018940E-8",
+        "upper": "-1.1647567327299768180637E-8"
+      }
+    },
+    {
+      "D": "2.4",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.42143937212207880000001",
+        "upper": "-0.42143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2214393721220787999999",
+        "upper": "5.2214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079746856635907661899405",
+        "upper": "0.00080264947832371216201337"
+      },
+      "central_force_difference": {
+        "lower": "0.0000022107963530251657836205",
+        "upper": "0.000010985400905311457220379"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-3.4461861170287377831301E-8",
+        "upper": "-6.9354005594046697069643E-9"
+      }
+    },
+    {
+      "D": "2.405",
+      "direction": "inward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.41643937212207880000001",
+        "upper": "-0.41643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2264393721220787999999",
+        "upper": "5.2264393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00079895887231795500933615",
+        "upper": "0.00080415035902150093287620"
+      },
+      "central_force_difference": {
+        "lower": "7.0991565592654619004282E-7",
+        "upper": "0.0000094950949457429156090290"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-2.9786682051446966568165E-8",
+        "upper": "-2.2270478933217319195136E-9"
+      }
+    },
+    {
+      "D": "2.41",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.41143937212207880000001",
+        "upper": "-0.41143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2314393721220787999999",
+        "upper": "5.2314393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080044796862812214072238",
+        "upper": "0.00080565002474927361034448"
+      },
+      "central_force_difference": {
+        "lower": "-7.8975007437856548555393E-7",
+        "upper": "0.0000080059986381082184301111"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-2.5115297674904724090084E-8",
+        "upper": "2.4774933493620920899048E-9"
+      }
+    },
+    {
+      "D": "2.415",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.40643937212207880000001",
+        "upper": "-0.40643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2364393721220787999999",
+        "upper": "5.2364393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080193585614457906058722",
+        "upper": "0.00080714847635877022311042"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000022882016841552799489053",
+        "upper": "0.0000065181111219314002626873"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-2.0447705362247603488868E-8",
+        "upper": "7.1782258748154248451102E-9"
+      }
+    },
+    {
+      "D": "2.42",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.40143937212207880000001",
+        "upper": "-0.40143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2414393721220787999999",
+        "upper": "5.2414393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080342253572617070995589",
+        "upper": "0.00080864571470562576365170"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000037854400235381365938690",
+        "upper": "0.0000050314315328670669976977"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-1.5783902324040255393812E-8",
+        "upper": "1.1875152278184586407406E-8"
+      }
+    },
+    {
+      "D": "2.425",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.39643937212207880000001",
+        "upper": "-0.39643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2464393721220787999999",
+        "upper": "5.2464393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080490800823553427802682",
+        "upper": "0.00081014174064931814799809"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000052814659749009701073444",
+        "upper": "0.0000035459590311739480938489"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-1.1123886062280874398312E-8",
+        "upper": "1.6568275418293865186570E-8"
+      }
+    },
+    {
+      "D": "2.43",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.39143937212207880000001",
+        "upper": "-0.39143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2514393721220787999999",
+        "upper": "5.2514393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080639227453904809795104",
+        "upper": "0.00081163655505311672000931"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000067762803746459095642983",
+        "upper": "0.0000020616927236064956153663"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-6.4676536903895964769618E-9",
+        "upper": "2.1257597765389490973576E-8"
+      }
+    },
+    {
+      "D": "2.435",
+      "direction": "unresolved",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.38643937212207880000001",
+        "upper": "-0.38643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2564393721220787999999",
+        "upper": "5.2564393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080787533550678107772309",
+        "upper": "0.00081313015878403129404588"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000082698841055231708574716",
+        "upper": "5.7863175583620309991286E-7"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "-1.8152025160755869137575E-9",
+        "upper": "2.5943122206051327793830E-8"
+      }
+    },
+    {
+      "D": "2.44",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.38143937212207880000001",
+        "upper": "-0.38143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2614393721220787999999",
+        "upper": "5.2614393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00080935719201244266017491",
+        "upper": "0.00081462255271276172999247"
+      },
+      "central_force_difference": {
+        "lower": "-0.0000097622780326319779875542",
+        "upper": "-9.0322475144700816840324E-7"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "2.8334701251964133916771E-9",
+        "upper": "3.0624851432570210363338E-8"
+      }
+    },
+    {
+      "D": "2.445",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.37643937212207880000001",
+        "upper": "-0.37643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2664393721220787999999",
+        "upper": "5.2664393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081083784493333330614035",
+        "upper": "0.00081611373771364803466906"
+      },
+      "central_force_difference": {
+        "lower": "-0.000011253463031792564781479",
+        "upper": "-0.0000023838776740633720165146"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "7.4783670089839660022335E-9",
+        "upper": "3.5302788164992549013733E-8"
+      }
+    },
+    {
+      "D": "2.45",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.37143937212207880000001",
+        "upper": "-0.37143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2714393721220787999999",
+        "upper": "5.2714393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081231729515029549493288",
+        "upper": "0.00081760371466462098374117"
+      },
+      "central_force_difference": {
+        "lower": "-0.000012743439982391558728729",
+        "upper": "-0.0000038633278913995159339050"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "1.2119490994111359327689E-8",
+        "upper": "3.9976935234387056539163E-8"
+      }
+    },
+    {
+      "D": "2.455",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.36643937212207880000001",
+        "upper": "-0.36643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2764393721220787999999",
+        "upper": "5.2764393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081379554354766523635261",
+        "upper": "0.00081909248444715325831408"
+      },
+      "central_force_difference": {
+        "lower": "-0.000014232209774438732639603",
+        "upper": "-0.0000053415762792543580156709"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "1.6756844717358276852792E-8",
+        "upper": "4.4647295277533416424376E-8"
+      }
+    },
+    {
+      "D": "2.46",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.36143937212207880000001",
+        "upper": "-0.36143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2814393721220787999999",
+        "upper": "5.2814393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081527259101322408851200",
+        "upper": "0.00082058004794621109046939"
+      },
+      "central_force_difference": {
+        "lower": "-0.000015719773272991699538327",
+        "upper": "-0.0000068186237453180754316440"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "2.1390431204082460681092E-8",
+        "upper": "4.9313871097744765847893E-8"
+      }
+    },
+    {
+      "D": "2.465",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.35643937212207880000001",
+        "upper": "-0.35643937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2864393721220787999999",
+        "upper": "5.2864393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081674843843815167584093",
+        "upper": "0.00082206640605020641207432"
+      },
+      "central_force_difference": {
+        "lower": "-0.000017206131367846237573458",
+        "upper": "-0.0000082944711793864463303816"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "2.6020252980041291834822E-8",
+        "upper": "5.3976665553845393219490E-8"
+      }
+    },
+    {
+      "D": "2.47",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.35143937212207880000001",
+        "upper": "-0.35143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.2914393721220787999999",
+        "upper": "5.2914393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00081822308671697870170288",
+        "upper": "0.00082355155965094950126521"
+      },
+      "central_force_difference": {
+        "lower": "-0.000018691284973489119567696",
+        "upper": "-0.0000097691194533136793889773"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "3.0646313015081361186275E-8",
+        "upper": "5.8635681449148435717689E-8"
+      }
+    },
+    {
+      "D": "2.48",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.34143937212207880000001",
+        "upper": "-0.34143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.3014393721220787999999",
+        "upper": "5.3014393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00082116878943093077120093",
+        "upper": "0.00082651825692663114475725"
+      },
+      "central_force_difference": {
+        "lower": "-0.000021657982249572428836449",
+        "upper": "-0.000012714822166864083110315"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "3.9887158853613158271400E-8",
+        "upper": "6.7942388770614314807972E-8"
+      }
+    },
+    {
+      "D": "2.49",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.33143937212207880000001",
+        "upper": "-0.33143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.3114393721220787999999",
+        "upper": "5.3114393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00082410970637659261749804",
+        "upper": "0.00082948014697393656342338"
+      },
+      "central_force_difference": {
+        "lower": "-0.000024619872298127204114264",
+        "upper": "-0.000015655739111276572795742"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "4.9112991507005432367805E-8",
+        "upper": "7.7234015238847320006244E-8"
+      }
+    },
+    {
+      "D": "2.5",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.32143937212207880000001",
+        "upper": "-0.32143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.3214393721220787999999",
+        "upper": "5.3214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00082704584482616776847700",
+        "upper": "0.00083243723704497085600573"
+      },
+      "central_force_difference": {
+        "lower": "-0.000027576962367096903998397",
+        "upper": "-0.000018591877562916316472917"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "5.8323833818096915138085E-8",
+        "upper": "8.6510584196286544056421E-8"
+      }
+    },
+    {
+      "D": "2.7",
+      "direction": "outward",
+      "left_curvature_sign": -1,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-0.12143937212207880000001",
+        "upper": "-0.12143937212207879999999"
+      },
+      "bare_right_curvature": {
+        "lower": "5.5214393721220787999999",
+        "upper": "5.5214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00088477672108999100976135",
+        "upper": "0.00089058260998915807313685"
+      },
+      "central_force_difference": {
+        "lower": "-0.000085722335312257397121557",
+        "upper": "-0.000076322753825766281765226"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "2.3942905169604955517570E-7",
+        "upper": "2.6891610449553127182299E-7"
+      }
+    },
+    {
+      "D": "2.8214393721220788",
+      "direction": "outward",
+      "left_curvature_sign": 0,
+      "strictly_positive_bare_curvatures": false,
+      "bare_left_curvature": {
+        "lower": "-4.3669615245151858067024E-36",
+        "upper": "4.3669615245151858067024E-36"
+      },
+      "bare_right_curvature": {
+        "lower": "5.6428787442441575999999",
+        "upper": "5.6428787442441576000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00091892574183125268911795",
+        "upper": "0.00092497907265168350299101"
+      },
+      "central_force_difference": {
+        "lower": "-0.00012011879797296214266668",
+        "upper": "-0.00011047177456884864543086"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "3.4655657632498559905798E-7",
+        "upper": "3.7681986997384342430451E-7"
+      }
+    },
+    {
+      "D": "3",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "0.17856062787792119999999",
+        "upper": "0.17856062787792120000001"
+      },
+      "bare_right_curvature": {
+        "lower": "5.8214393721220787999999",
+        "upper": "5.8214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.00096793191139122631722967",
+        "upper": "0.00097434323679576751425358"
+      },
+      "central_force_difference": {
+        "lower": "-0.00016948296212197552448028",
+        "upper": "-0.00015947794412389290299155"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "5.0029186660083269089227E-7",
+        "upper": "5.3167821345567745083827E-7"
+      }
+    },
+    {
+      "D": "5",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "2.1785606278779211999999",
+        "upper": "2.1785606278779212000001"
+      },
+      "bare_right_curvature": {
+        "lower": "7.8214393721220787999999",
+        "upper": "7.8214393721220788000001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0014325037198607149768221",
+        "upper": "0.0014424720682039080062666"
+      },
+      "central_force_difference": {
+        "lower": "-0.00063761179353577141496025",
+        "upper": "-0.00062404975258772616411696"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000019576814693778032960835",
+        "upper": "0.0000020002264200513764080825"
+      }
+    },
+    {
+      "D": "10",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "7.1785606278779211999999",
+        "upper": "7.1785606278779212000001"
+      },
+      "bare_right_curvature": {
+        "lower": "12.821439372122078799999",
+        "upper": "12.821439372122078800001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0021642534288810352308930",
+        "upper": "0.0021803878488708810897412"
+      },
+      "central_force_difference": {
+        "lower": "-0.0013755275742291449954255",
+        "upper": "-0.0013557994615816459211973"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000042532241479875665390864",
+        "upper": "0.0000043151124629048354108818"
+      }
+    },
+    {
+      "D": "20",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "17.178560627877921199999",
+        "upper": "17.178560627877921200001"
+      },
+      "bare_right_curvature": {
+        "lower": "22.821439372122078799999",
+        "upper": "22.821439372122078800001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0028696383076613179199057",
+        "upper": "0.0028923369000403109941168"
+      },
+      "central_force_difference": {
+        "lower": "-0.0020874766254156990799228",
+        "upper": "-0.0020611843403448044300883"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000064660587710818617779295",
+        "upper": "0.0000065485393179187667556108"
+      }
+    },
+    {
+      "D": "30",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "27.178560627877921199999",
+        "upper": "27.178560627877921200001"
+      },
+      "bare_right_curvature": {
+        "lower": "32.821439372122078799999",
+        "upper": "32.821439372122078800001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0032150783922052574253541",
+        "upper": "0.0032412111832169505448149"
+      },
+      "central_force_difference": {
+        "lower": "-0.0024363509085707398866447",
+        "upper": "-0.0024066244249103426795130"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000075497250264788817730732",
+        "upper": "0.0000076429788578025181777776"
+      }
+    },
+    {
+      "D": "50",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "47.178560627877921199999",
+        "upper": "47.178560627877921200001"
+      },
+      "bare_right_curvature": {
+        "lower": "52.821439372122078799999",
+        "upper": "52.821439372122078800001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0035573872248011843081586",
+        "upper": "0.0035870675243776490242352"
+      },
+      "central_force_difference": {
+        "lower": "-0.0027822072497693636949876",
+        "upper": "-0.0027489332574683442333948"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000086235683340873947599902",
+        "upper": "0.0000087279509273230360122398"
+      }
+    },
+    {
+      "D": "100",
+      "direction": "outward",
+      "left_curvature_sign": 1,
+      "strictly_positive_bare_curvatures": true,
+      "bare_left_curvature": {
+        "lower": "97.178560627877921199999",
+        "upper": "97.178560627877921200001"
+      },
+      "bare_right_curvature": {
+        "lower": "102.82143937212207879999",
+        "upper": "102.82143937212207880001"
+      },
+      "scalar_force_moment": {
+        "lower": "0.0038670384190244108699218",
+        "upper": "0.0039000546148799765891653"
+      },
+      "central_force_difference": {
+        "lower": "-0.0030951943402726342942366",
+        "upper": "-0.0030585844516906277608391"
+      },
+      "outward_acceleration_per_energy_per_radius": {
+        "lower": "0.0000095949627052505093161016",
+        "upper": "0.0000097098102003201347542927"
+      }
+    }
+  ],
+  "input_SHA256": {
+    "manuscripts/20261203_PROJECTED_RESPONSE/main.tex": "06c62937f97eba16205f6a1d6d78e858919816e7641eba8a7c07239e0306bc3c",
+    "manuscripts/20261203_PROJECTED_RESPONSE/reproduction/central.py": "4441f230ea4415019ba6b7843349d5a5fed6eabf039a58aa2d8897d882e249f8",
+    "manuscripts/20261203_PROJECTED_RESPONSE/reproduction/central_refined.json": "9b6c61fab260ac330cae85e701b6b1c7bb068a7b6c396b437b46e6157e170f61",
+    "research/20261203T164259Z_SCALAR_BOUNDARY_STIFFNESS/RESULT.md": "04a32493da2a9c54680ab88b1b9071acd46c64c5f6ea80ed646e81c05388eaa0"
+  },
+  "implementation_SHA256": "09c0da5f46eb4ed51a931559f1123897a847673a09a9a793743f6cdbbb7edd91",
+  "elapsed_seconds": 53.1259401920106
+}

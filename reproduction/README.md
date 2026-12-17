@@ -1,4 +1,4 @@
-# Reproducing the cross-boundary and visible-wall results
+# Supplement to *Reversing the near-center force at fixed light bending in a stabilized braneworld*
 
 Preprint and supplement DOI: [10.5281/zenodo.25334032](https://doi.org/10.5281/zenodo.25334032).
 
@@ -17,6 +17,7 @@ The cross-boundary calculations use the same prescribed positive point source. T
 | [same-wall-force/experiment](same-wall-force/experiment/README.md) | The reduced torque fit reaches its first diagnostic profile crossings near 4.3 and 5.2 micrometres. Both science and calibration return to a common rescaling at large interval length. | Measured inputs from the cited public sources, Fourier–Bessel geometry, torque templates, profile calculations and controls |
 | [Gap and calibration records](same-wall-force/experiment/gap-records/README.md) | Run tables, display coordinates and calibration assumptions used to check the sensitivity of the reconstruction. | Three figure readings, eight direct science/centering joins, inferred display memberships and a verifier that works from the supplied CSVs |
 
+[Supporting derivations (PDF)](supporting-derivations.pdf) · [Editable TeX](supporting-derivations.tex). Sections S1–S4 give the high-stiffness bound, optical estimate, circular-probe benchmark and sufficient orbit radii.
 
 The following commands check the supplied records after extraction. The linked directory instructions also give the commands and software versions for recomputing the interval bounds from the transfer equations.
 
@@ -38,4 +39,4 @@ The new same-wall force and experimental sections have their own reproduction in
 
 The frozen transfer modules retain their original checksums. Their historical docstrings refer to RESULT.md. The reproduction instructions are now in each calculation directory’s README. Source-path strings in historical receipts identify archived inputs. All current replay commands read from this package.
 
-SHA256SUMS records the files in this reproduction directory.
+SHA256SUMS records the contents of this supplement.

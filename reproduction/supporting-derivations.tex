@@ -1,0 +1,165 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,lmodern}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\title{Supporting derivations for\\ \emph{Reversing the near-center force at fixed light bending in a stabilized braneworld}}
+\author{Ronald Bibb}
+\date{\small Preprint and supplement DOI: \href{https://doi.org/10.5281/zenodo.25334032}{10.5281/zenodo.25334032}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\e}{\mathrm e}
+\newcommand{\Gp}{G_{\rm N}}
+\newcommand{\GT}{G_{\rm T}}
+\newcommand{\RS}{G_{\rm S}}
+\newcommand{\BT}{B_{\rm T}}
+\newcommand{\BS}{B_{\rm S}}
+\newcommand{\AT}{A_{\rm T}}
+\newcommand{\AS}{A_{\rm S}}
+\begin{document}\maketitle
+The notation and boundary normalizations follow the accompanying article. The high-stiffness estimates use its reference warp and common induced coupling \(\beta=100\). Section and equation numbers prefixed by S refer to this supplement.
+
+\section{Central sign bounds at \texorpdfstring{\(D_0=D_1=100\)}{high stiffness}}\label{bounds}
+Write \(P=k^2\). For a radial equation \(-(A u')'+Q_Pu=0\) on the unit interval, the outward bulk Dirichlet-to-Neumann matrix has off-diagonal entry \(-\gamma\). With \(z(0)=0,\ A(0)z'(0)=1\), its Wronskian gives \(\gamma=1/z(1)>0\). Its two diagonal entries \(\mathcal A,\mathcal B\) are the Dirichlet minimum energies with endpoint values \((1,0)\) and \((0,1)\). The full endpoint response to a unit weak load is
+\begin{equation}
+ G_{01}(k)=
+ \frac{\gamma}
+ {(\mathcal A+\chi_0+P h_0)(\mathcal B+\chi_1+P h_1)-\gamma^2},
+ \label{dn}
+\end{equation}
+where \(\chi_b\) is the boundary spring coefficient in the chosen radial variable and \(h_b\) is its endpoint inertia. The denominator is positive for the tensor at \(P>0\) and for the scalar down to \(P=0\). This follows by minimizing the positive full form at prescribed endpoint values.
+
+For the tensor put \(a_*=\exp(\epsilon/12)\), so \(1\le a\le a_*\). The fundamental system for \(z,j=Az'\) has \(1/A\ge a_*^{-4}\) and \(Q_P\ge k^2\). Positive Volterra iteration compares it to constant coefficients and yields
+\(\gamma\le a_*^2k/\sinh(k/a_*^2)\). The tensor bulk Dirichlet-to-Neumann matrix is positive for \(P>0\), so its full determinant in \eqref{dn} is at least \(P^2d_0d_1\). It follows that
+\[
+ I_{\rm T}\le \frac{a_*^6}{d_0d_1}\int_0^\infty\frac{x\dd x}{\sinh x}
+      =\frac{a_*^6\pi^2}{4d_0d_1}<\frac{101}{400000}.
+\]
+The hyperbolic cosecant integral follows by expansion into positive exponentials.
+
+For the scalar substitute \(v=\phi'u\) in the quadratic form and integrate the cross derivative by parts. The transformed coefficients are \(A=a^{-2}\),
+\[
+ Q_P=a^{-2}[X^2-2XH+(2/3)\phi'^2]+P a^{-4},\quad
+ \chi_b=\kappa_b\phi_b'^2-\sigma_b X/a_b^2,\quad h_b=\frac{2}{D_b a_b^4}.
+\]
+The term \(\chi_1\) can be negative, and the full form nevertheless remains positive by congruence. The original cross response is \(\RS(k)=\phi'_0\phi'_1G_{01}(k)\). Put \(H_*=\epsilon(2X+1)/12\) and \(M^2=X^2+2XH_*+(2/3)X^2\epsilon<81/40\). Testing the two Dirichlet minima against the constant problem gives \(\mathcal A,\mathcal B\le z_k\coth z_k\) for \(z_k=(k^2+M^2)^{1/2}\). Positive Volterra comparison in the other direction gives \(\gamma\ge z_k/[a_*\sinh(a_*z_k)]\).
+
+For \(k\in[(n-1)/2,n/2]\), \(n=2,\ldots,8\), use \(U_n=(2n+3)/4\). Then
+\(z_k<U_n\), \(U_n\coth U_n<U_n+1/8\), and
+\(\gamma>(19/10)U_n\e^{-U_n}\).
+Here \(a_*<1001/1000\), \(U_n\le19/4\), and \(\e^{7/2}>29\) give these elementary hyperbolic bounds. The benchmark also gives \(\chi_0<17/5\), \(\chi_1<-13/10\), \(s<63/100\) and \(\phi'_0\phi'_1>19/4000\). Bounding the positive diagonal factors in \eqref{dn} above and dropping the negative \(-\gamma^2\) gives the following cell lower bounds on the \(k^2\RS(k)\) integral:
+\begin{samepage}
+\[
+ L_n=\frac{361(2n+3)(3n^2-3n+1)}
+ {96 \Xi_n (n^2+100n+855)(n^2+100n-85)},\qquad \e^{U_n}<\Xi_n .
+\]
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\(n\) & 2&3&4&5&6&7&8\\
+\(\Xi_n\)&6&10&16&26&43&71&117\\
+Strict lower bound on \(10^5 L_n\) &24&24&22&18&14&10&7\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{samepage}
+The exponential values can be bounded by the positive Taylor sum through degree 6 plus a geometric tail initialized at the seventh term for the factors \(\exp(1)\), \(\exp(1/4)\), and \(\exp(3/4)\). The former is below \(68/25\), and the latter two are below \(9/7\) and \(17/8\). These rational bounds, multiplied in the appropriate integer powers, give the \(\Xi_n\) row. Positivity of the original scalar resolvent follows by testing its weak equation against the negative part. It licenses omitting the complement of the scalar cells from this lower bound. Summing gives \(I_{\rm S}>119/10^5\). Since \(6s I_{\rm T}<1/1000\), the central sign in the force-moment identity in the article follows strictly.
+
+\section{Optical propagation and heat bounds}\label{optapp}
+The positive forms of the article define self-adjoint operators on the kinetic spaces. Their compact radial resolvents follow from the compact embedding of the trace-matched \(H^1\) form domain on the finite interval. Write \(k_{\rm T}(t)\) and \(k_{\rm S}(t)\) for their cross-endpoint heat matrix elements using the unit weak evaluations. For a generic endpoint kinetic weight \(h_b\), the evaluation representative has norm \(h_b^{-1/2}\). The radial wave energy propagates with unit speed in the optical coordinate \(\ell(y)=\int_0^y a^{-1}\dd y\). For a real radial wave \(u(\tau,y)\), let \(A\) denote the principal coefficient (\(a^4\) or \(p\)), \(h_b\) the endpoint kinetic weight and \(\chi_b\) the endpoint spring (\(0\) or \(\kappa_b\)). Multiplication of the unforced endpoint equation by \(\dot u_b=\partial_\tau u_b\) gives
+\[
+ \frac{\mathrm d}{\mathrm d\tau}
+   \left(\tfrac12 h_b\dot u_b^2+\tfrac12 \chi_b u_b^2\right)
+   =-\sigma_b A_b u'_b\dot u_b .
+\]
+The bulk energy identity gives the opposite endpoint term, so this flux is accounted for in the boundary energy. At a moving bulk edge the speed in \(y\) is \(\sqrt{A/w_{\rm bulk}}\), with \(w_{\rm bulk}\) the kinetic density. The inequality \(2|A u_y\dot u|\le\sqrt{A/w_{\rm bulk}}(A|u_y|^2+w_{\rm bulk}|\dot u|^2)\) bounds the boundary flux by the energy swept by that edge. More explicitly, let \(y_f(\tau)\) move to the right at that speed and let \(e\) be the full nonnegative bulk energy density. The derivative of the energy on \([y_f,1]\), including the right endpoint energy, is \(-A u_y\dot u|_{y_f}-\dot y_f e(y_f)\le0\). If the exterior data vanish initially, its energy remains zero. In the tensor sector the zero derivative and zero velocity there keep the exterior field at its initial value. Thus a wave with data in a collar of one endpoint has vanishing field at the other before the corresponding collar distance. Take trace-matched profiles supported in a collar of width \(\delta\), with fixed endpoint value and bounded absolute value. Their bulk kinetic norms are \(O(\sqrt\delta)\), so the profiles converge in the kinetic space to the endpoint vector. Apply the energy estimate at a time strictly below \(L_{\rm opt}\) before sending \(\delta\) to zero. The bound \(\|\cos(t\sqrt L)\|\le1\) and bounded endpoint evaluation preserve the zero pairing before \(L_{\rm opt}=\ell(1)>0\) in this limit.
+
+Gaussian subordination of the wave cosine gives, for either operator,
+\begin{equation}
+  |k(t)|\le\frac{\sqrt2}{\sqrt{h_0h_1}}
+        \exp[-A_{\rm opt}/t],\qquad A_{\rm opt}=L_{\rm opt}^2/8 .
+ \label{opt}
+\end{equation}
+Indeed the spectral theorem gives \(\exp(-tL)=(\pi t)^{-1/2}\int_0^\infty\exp[-u^2/(4t)]\cos(u\sqrt L)\dd u\). Finite propagation restricts the endpoint pairing in this integral to \(u\ge L_{\rm opt}\). Its magnitude is bounded by the product of the endpoint norms. Splitting the exponential in half then gives
+\[
+ \frac1{\sqrt{\pi t}}\int_{L_{\rm opt}}^\infty \e^{-u^2/(4t)}\dd u
+ \le\frac{\e^{-L_{\rm opt}^2/(8t)}}{\sqrt{\pi t}}
+      \int_0^\infty \e^{-u^2/(8t)}\dd u
+ =\sqrt2\,\e^{-L_{\rm opt}^2/(8t)} .
+\]
+ The heat matrix is bounded at long heat times. The scalar one decays exponentially because \(q/w\) and \(\kappa_b/\rho_b\) have strictly positive minima. The tensor semigroup preserves positivity by truncation of the radial energy form: the positive and negative parts have disjoint bulk energy and endpoint pairings. In particular \(k_{\rm T}(t)\ge0\), and its limit at long times is \(1/N\) by the positive gap above the constant mode.
+
+\section{Circular probes and the high-stiffness benchmark}\label{orbitsec}
+Returning to \(\beta_0=\beta_1=100\), take \(D_0=D_1=100\). At this reference stiffness, the analytic bound \(6s I_{\rm T}-I_{\rm S}<-19/10^5\) gives the outward sign (\ref{bounds}). The 1,024-cell calculation gives \(4.78<I_{\rm S}/(6sI_{\rm T})<4.85\) and the observable bounds in Table~\ref{numerics}. The radial acceleration is \(-2\Phi_2 R/a_b^2+O(R^3)\) in the background-normalized receiver coordinates. At the center itself the acceleration vanishes by symmetry. In the receiver's local orthonormal frame the linear tidal tensor there is \(R_{\hat0\hat i\hat0\hat j}=2\Phi_2\delta_{ij}/a_b^2\), with geodesic deviation \(\ddot{\xi}^{\hat i}=-R_{\hat0\hat i\hat0\hat j}\xi^{\hat j}\). Neighboring freely falling probes initially at rest therefore separate in every spatial direction. Light bending samples the metric along the entire ray.
+
+\begin{table}[htbp]
+\centering
+\caption{Interval bounds on the full response at \(D_0=D_1=100\) on 1,024 bulk cells, in interval units. Each observable is rounded outward from its own enclosure. Here \(a_b=1\) and \(b_{\rm phys}=b_0\).}
+\label{numerics}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Enclosure\\
+\midrule
+\(\Phi_2/E\) & \([-4.8550,-4.7974]\times10^{-6}\)\\
+\(\displaystyle\lim_{R\downarrow0}\frac{a_R}{ER}\) & \([9.5949,9.7099]\times10^{-6}\)\\[0.35em]
+\(\displaystyle\lim_{b_{\rm phys}\downarrow0}\frac{\alpha(b_{\rm phys})}{E b_{\rm phys}}\) & \([2.09730,2.11172]\times10^{-5}\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The leading weak-field probe Lagrangian per unit mass is
+\((\dot R^2+R^2\dot\varphi^2)/2-\Phi(R)\), where the dot denotes \(T\)-time. The angular momentum per unit mass \(\ell_{\rm pr}=R^2\dot\varphi\) is fixed when testing radial stability. Circular existence and radial oscillation about a circle obey
+\begin{equation}
+ \Omega^2=\frac{\Phi_R}{R},\qquad
+ \omega_{\rm rad}^2=\Phi_{RR}+\frac{3\Phi_R}{R}.
+ \label{orbits}
+\end{equation}
+In the latter relation the derivative of the centrifugal term is taken at fixed \(\ell_{\rm pr}\). For the high-stiffness benchmark, \(\Phi_2<0\) excludes small circular orbits, whereas the far massless tensor pole gives \(\Omega^2,\omega_{\rm rad}^2\sim\Gp E_b/R^3>0\). The corresponding inner and outer estimates in \ref{orbitapp} bound the differentiated massive remainders and give sufficient radial intervals for both conclusions.
+
+On the inward branch \(\Phi_2>0\), so both frequencies in \eqref{orbits} are positive sufficiently near the center; on the outward branch small circular probes are excluded. At \(D_*\) the quadratic coefficient alone no longer decides this question. The far attractive field and a sufficiently distant radially stable branch persist at each fixed \(D>0\). The scalar gap estimate in \eqref{outer} gives no common exterior radius as \(D\) tends to zero.
+
+\section{Sufficient radial bounds for circular probes}\label{orbitapp}
+To make the inner statement quantitative let \(\Gamma_*=19/(10800000\pi^2s)\) and
+\[
+ M_{\Phi}=\int_0^\infty (4\pi t)^{-3/2}t^{-2}
+       \left[\tfrac23 |k_{\rm T}(t)|+\frac{|\mathcal K_{\rm S}(t)|}{9s}\right]\dd t .
+\]
+By \eqref{opt},
+\[
+ M_{\Phi}\le\overline M_{\Phi}=
+ \frac{\sqrt2\,A_{\rm opt}^{-5/2}}{16\pi\sqrt{d_0d_1}}
+ +\frac{\sqrt2\,A_{\rm opt}^{-3/2}}{144\pi s\sqrt{\rho_0\rho_1}} .
+\]
+Differentiating the heat representation in the article gives
+\(|\Phi_r-2\Phi_2 r|\le E M_{\Phi}r^3/8\). Therefore \(\Phi_r<-E\Gamma_*r\) for \(0<r\le(8\Gamma_*/\overline M_{\Phi})^{1/2}\). Equation \eqref{orbits} excludes real circular probes throughout this sufficient inner region.
+
+For the outer statement let \(u_j\) and \(v_i\) be orthonormal tensor and scalar radial modes in their respective kinetic spaces, with tensor masses \(m_j\) and scalar masses \(\mu_i>0\). Remove the constant tensor term explicitly. With \(Y_m=\e^{-mr}/(4\pi r)\), the metric response in the article becomes
+\[
+ \frac{\Phi(r)}{E}=-\frac{Y_0}{2N}-\frac23\sum_{j\ge1}u_j(0)u_j(1)Y_{m_j}
+             -\sum_i\frac{v_i(0)v_i(1)}{9s\mu_i^2}Y_{\mu_i}.
+\]
+The absolute sums of the tensor and scalar coefficients before their factors \(2/3\) and \(1\) are bounded by
+\[
+ \Sigma_{\rm T}=\sqrt{(1/d_0-1/N)(1/d_1-1/N)},\qquad
+ \Sigma_{\rm S}=\sqrt{\prod_{b=0,1}
+        \left(\frac{1}{6N}-\frac{\sigma_bH_b}{3s_b}\right)} .
+\]
+These follow from Cauchy--Schwarz on the endpoint evaluation vectors, Parseval, and the static scalar identity in the article. Subtracting the constant from the tensor endpoint norm explains \(1/N\) in \(\Sigma_{\rm T}\). The complete scalar inverse appears in \(\Sigma_{\rm S}\). Lower bounds on the positive masses are
+\[
+ g_{\rm T}^2=\frac{2}{N\int_0^1 a^{-4}\dd y},\qquad
+ g_{\rm S}^2=\min\left\{\inf_{[0,1]} q/w,\ \min_b\kappa_b/\rho_b\right\}.
+\]
+The tensor bound follows by expressing a mean-zero kinetic norm as the weighted variance of \(u(y)-u(z)\) and applying Cauchy--Schwarz to the intervening derivative. The scalar bound follows by dropping a positive derivative term.
+
+After differentiating each exterior Yukawa term, the weights entering \(\Omega^2\) are multiplied by \((1+x)\e^{-x}\) and those entering \(\omega_{\rm rad}^2\) by \((1+x-x^2)\e^{-x}\), with \(x=mr\). Their absolute values are bounded by \(2\e^{-x/2}\) and \(4\e^{-x/2}\). Hence for any fixed \(0<\varepsilon_{\rm orb}<1/2\), the sufficient exterior condition is
+\begin{align}
+  \Delta_{\rm orb}(r)&=\frac{16N}{3}\Sigma_{\rm T}\e^{-g_{\rm T}r/2}
+        +8N \Sigma_{\rm S}\e^{-g_{\rm S}r/2}\le\varepsilon_{\rm orb},\nonumber\\
+ \left|\frac{\Omega^2}{\omega_0^2}-1\right|&\le \Delta_{\rm orb}(r)/2,\qquad
+ \left|\frac{\omega_{\rm rad}^2}{\omega_0^2}-1\right|\le \Delta_{\rm orb}(r),\qquad
+ \omega_0^2=\Gp E_b/R^3 .
+ \label{outer}
+\end{align}
+Both frequencies are then positive. The condition defines a nonempty outer interval because both exponentials decay. The same coefficient bounds control the potentials, their radius-weighted derivatives and the probe speed squared by \(O(E/r)\) on that interval. For a sufficiently small positive \(E\), the exterior linear metric and the test-orbit speed are both weak perturbations about the static background. Since \(\Phi_R<0\) near the center and \(\Phi_R>0\) throughout this exterior region, continuity requires at least one intervening positive radius where the leading radial force vanishes. Light still bends inward at every positive impact parameter. For the reference benchmark \(D_0=D_1=100\), these exterior bounds do not locate the first zero or count the intervening circular branches. The finite-radius analysis in the article locates the first zero for the distinct example \(D_0=D_1=3\).
+
+\end{document}

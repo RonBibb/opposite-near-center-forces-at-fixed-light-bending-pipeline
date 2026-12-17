@@ -1,0 +1,42 @@
+[
+  {
+    "persistent_id": "hdl:1773/45542",
+    "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/6013936a-da00-42b7-ba0a-4dff0cb05bf8/content",
+    "exact_version": "University of Washington ResearchWorks original, Lee_washington_0250E_21241.pdf",
+    "used": "printed pp. 124 (PDF p. 136), 146–154 (PDF pp. 158–166), and cited chapters. ResearchWorks ORIGINAL has one bitstream.",
+    "sha256": "00d13a466e4f8c14c3f6067d49d90fd0c49a89e72a8cf93f3a79c18d6aef924a",
+    "filename": "lee_thesis.pdf"
+  },
+  {
+    "persistent_id": "doi:10.1103/PhysRevLett.124.101101",
+    "url": "https://link.aps.org/accepted/10.1103/PhysRevLett.124.101101",
+    "exact_version": "APS-hosted CHORUS accepted manuscript, with a publisher cover page",
+    "used": "Figs. 2–5, printed p. 4 (PDF p. 5) for vector Fig. 5, Eq. (2), reference 27.",
+    "sha256": "0281d33b55c41d34a3427ee8e2098b874482c0338c67834fdf46c7d6eca545c1",
+    "filename": "prl_accepted.pdf"
+  },
+  {
+    "persistent_id": "arXiv:2002.11761v1",
+    "url": "https://arxiv.org/src/2002.11761v1",
+    "exact_version": "Gzipped v1 author-source tar archive with 11 members",
+    "used": "fig5a.pdf standalone vector; no run-data files.",
+    "sha256": "114bac164ab553858a310a569b5a165cc3a97b03285dc880288c5ecbf3284952",
+    "filename": "prl_arxiv_v1_source.tar"
+  },
+  {
+    "persistent_id": "doi:10.1088/1361-6382/abebf2",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6382/abebf2/ampdf",
+    "exact_version": "IOP accepted manuscript CQG-107731.R1, Lee, Adelberger, Marcoline, Terrano and Heckel",
+    "used": "§7 reuses 95 science observations for IPL fits and states the same five-prior structure; no science run rows.",
+    "sha256": "3e48697910da99acae65541546fca053792e3fca4d5fe99fe923dceba8817411",
+    "filename": "lee_cqg_accepted.pdf"
+  },
+  {
+    "persistent_id": "hdl:1773/24309",
+    "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/a6f4c07a-690e-4cb9-89f8-a35a88fe22bb/content",
+    "exact_version": "University of Washington ResearchWorks thesis, Ted S. Cook 2013",
+    "used": "§6.4, predecessor calibration method and nominal sphere diameters.",
+    "sha256": "77c660f64473b6103b4d5d7f9da17a964b56a11807d807df57adf4a77dec05d8",
+    "filename": "cook_content.pdf"
+  }
+]

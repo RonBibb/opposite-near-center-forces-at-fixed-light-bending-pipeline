@@ -1,0 +1,65 @@
+{
+  "method": "Independent original-variable shooting with DOP853, Bessel window and Simpson quadrature",
+  "provenance": "Floating point convergence check, without interval arithmetic",
+  "runtime": {
+    "python": "3.14.4",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "meshes": [
+    {
+      "momentum_cutoff": 32,
+      "panels": 2048,
+      "relative_tolerance": "1e-10",
+      "absolute_tolerance": "1e-12",
+      "n": [
+        0.37301347286176023,
+        0.7424842904092808
+      ],
+      "common_tensor_moment": 3.9468657819193996e-05,
+      "common_tensor_F": -4.443345696683495e-07,
+      "case_results": {
+        "soft": {
+          "scalar_moment": 1.202257629654203e-05,
+          "scalar_F": 8.145021762748834e-08,
+          "F": -3.628843520408612e-07,
+          "a_per_E": -1.4515374081634447e-06
+        },
+        "stiff": {
+          "scalar_moment": 0.00010067980465393784,
+          "scalar_F": 6.820827580952739e-07,
+          "F": 2.3774818842692436e-07,
+          "a_per_E": 9.509927537076975e-07
+        }
+      },
+      "rhs_evaluations": 1001
+    },
+    {
+      "momentum_cutoff": 48,
+      "panels": 6144,
+      "relative_tolerance": "3e-12",
+      "absolute_tolerance": "3e-14",
+      "n": [
+        0.37301347286176023,
+        0.7424842904092808
+      ],
+      "common_tensor_moment": 3.946865781918712e-05,
+      "common_tensor_F": -4.4433456966827206e-07,
+      "case_results": {
+        "soft": {
+          "scalar_moment": 1.2022576296367087e-05,
+          "scalar_F": 8.145021762630315e-08,
+          "F": -3.6288435204196894e-07,
+          "a_per_E": -1.4515374081678757e-06
+        },
+        "stiff": {
+          "scalar_moment": 0.00010067980465393788,
+          "scalar_F": 6.820827580952742e-07,
+          "F": 2.3774818842700213e-07,
+          "a_per_E": 9.509927537080085e-07
+        }
+      },
+      "rhs_evaluations": 2309
+    }
+  ]
+}

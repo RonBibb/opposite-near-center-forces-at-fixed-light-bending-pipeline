@@ -1,0 +1,313 @@
+{
+  "beta0_and_beta1": "10",
+  "X": "1.4107196860610394",
+  "epsilon": "0.01",
+  "source": "Same prescribed conserved positive point worldline at rest on boundary 1; empty receiver 0.",
+  "observable": "Outward-positive a_R^(1)/(E R); at R=0, its regular center limit.",
+  "settings": {
+    "bulk_cells": 256,
+    "grid_multiplier": 1,
+    "momentum_grid": [
+      [
+        "0.005",
+        "0.1",
+        190
+      ],
+      [
+        "0.1",
+        "1",
+        450
+      ],
+      [
+        "1",
+        "4",
+        750
+      ],
+      [
+        "4",
+        "12",
+        800
+      ],
+      [
+        "12",
+        "32",
+        400
+      ],
+      [
+        "32",
+        "160",
+        256
+      ]
+    ],
+    "momentum_points": 2847,
+    "precision_bits": 120
+  },
+  "runtime": {
+    "workers": 6,
+    "python": "3.14.4",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "elapsed_seconds": 1.4710596670629457
+  },
+  "background_and_normalization": {
+    "H0": {
+      "lower": "0.0015674663178455993120208",
+      "upper": "0.0015674663178455993120209"
+    },
+    "H1": {
+      "lower": "-0.00064378927397679803967447",
+      "upper": "-0.00064378927397679803967446"
+    },
+    "n0": {
+      "lower": "0.96865067364308801375958",
+      "upper": "0.96865067364308801375959"
+    },
+    "n1": {
+      "lower": "0.98712421452046403920651",
+      "upper": "0.98712421452046403920652"
+    },
+    "s": {
+      "lower": "0.95617853536465161429963",
+      "upper": "0.95617853536465161429964"
+    },
+    "tensor_normalization_N_bounds": {
+      "lower": "20.999999999998113664188",
+      "upper": "21.001668056329368438894"
+    },
+    "scalar_kappa0": {
+      "lower": "6.8824260882340407394081",
+      "upper": "6.8824260882340407394082"
+    },
+    "scalar_kappa1": {
+      "lower": "6.7536248919851213133127",
+      "upper": "6.7536248919851213133128"
+    },
+    "scalar_w0": {
+      "lower": "50.247972926340614177306",
+      "upper": "50.247972926340614177307"
+    },
+    "scalar_w1": {
+      "lower": "844.21700668572304987806",
+      "upper": "844.21700668572304987807"
+    },
+    "scalar_R_at_0_upper_bound": {
+      "lower": "0.068298466811760829592831",
+      "upper": "0.068298466811760829592832"
+    }
+  },
+  "force_tail_upper_bounds": {
+    "tensor_k4": {
+      "IR": {
+        "lower": "2.0833333333333333333333E-9",
+        "upper": "2.0833333333333333333334E-9"
+      },
+      "UV": {
+        "lower": "3.5495235341657967750656E-63",
+        "upper": "3.5495235341657967750657E-63"
+      }
+    },
+    "scalar_k2_all_stiffnesses": {
+      "IR": {
+        "lower": "2.8457694504900345663679E-9",
+        "upper": "2.8457694504900345663680E-9"
+      },
+      "UV": {
+        "lower": "7.8001998125696839164996E-17",
+        "upper": "7.8001998125696839164997E-17"
+      }
+    },
+    "lensing_tensor_k3": {
+      "IR": {
+        "lower": "6.2499999999999999999999E-7",
+        "upper": "6.2500000000000000000001E-7"
+      },
+      "UV": {
+        "lower": "2.2044784495369671481854E-65",
+        "upper": "2.2044784495369671481855E-65"
+      }
+    }
+  },
+  "case_inputs": [
+    {
+      "case": "D0=3,D1=1/12",
+      "reciprocal_D0": "1/3",
+      "reciprocal_D1": "12"
+    },
+    {
+      "case": "D0=3,D1=3",
+      "reciprocal_D0": "1/3",
+      "reciprocal_D1": "1/3"
+    },
+    {
+      "case": "D0=D1=2.440",
+      "reciprocal_D0": "25/61",
+      "reciprocal_D1": "25/61"
+    },
+    {
+      "case": "D0=3,D1=inf",
+      "reciprocal_D0": "1/3",
+      "reciprocal_D1": "0"
+    },
+    {
+      "case": "D0=D1=inf",
+      "reciprocal_D0": "0",
+      "reciprocal_D1": "0"
+    }
+  ],
+  "bare_curvatures_for_examples": {
+    "D0=3": {
+      "lower": "0.17856062787792119999999",
+      "upper": "0.17856062787792120000001"
+    },
+    "D1=1/12": {
+      "lower": "2.9047727054554121333333",
+      "upper": "2.9047727054554121333334"
+    },
+    "D1=3": {
+      "lower": "5.8214393721220787999999",
+      "upper": "5.8214393721220788000001"
+    }
+  },
+  "tensor_moments_by_radius": {
+    "0": {
+      "tensor_force_moment": {
+        "lower": "0.017814730781621575832267",
+        "upper": "0.018017709638426778499870"
+      },
+      "tensor_force_moment_times_6s": {
+        "lower": "0.10220437911656346602338",
+        "upper": "0.10336888327973439788420"
+      }
+    },
+    "4": {
+      "tensor_force_moment": {
+        "lower": "0.0017868594005231906722054",
+        "upper": "0.0018190823860901227108424"
+      },
+      "tensor_force_moment_times_6s": {
+        "lower": "0.010251339626376586173997",
+        "upper": "0.010436205190428092399949"
+      }
+    }
+  },
+  "inward_lensing_slope_per_energy": {
+    "lower": "0.0011689648799801943823695",
+    "upper": "0.0011843723532365402206779"
+  },
+  "results_by_radius": {
+    "0": {
+      "D0=3,D1=1/12": {
+        "scalar_force_moment": {
+          "lower": "0.000071190980443252540552790",
+          "upper": "0.000072635285202598522900231"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.10329769230025659528586",
+          "upper": "-0.10213174383039541755827"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.00020270204254302370827646",
+          "upper": "-0.00020041408947690797504037"
+        },
+        "direction": "inward"
+      },
+      "D0=3,D1=3": {
+        "scalar_force_moment": {
+          "lower": "0.0016146494495696598896220",
+          "upper": "0.0016502737699592754942761"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.10175423383175635372268",
+          "upper": "-0.10055410534501257480100"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.00019967329944847733713687",
+          "upper": "-0.00019731827455871098209172"
+        },
+        "direction": "inward"
+      },
+      "D0=D1=2.440": {
+        "scalar_force_moment": {
+          "lower": "0.0013359303587183813306928",
+          "upper": "0.0013648899127904979196338"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.10203295292263605399104",
+          "upper": "-0.10083948920215293066622"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.00020022023250021447893233",
+          "upper": "-0.00019787828614425961859524"
+        },
+        "direction": "inward"
+      },
+      "D0=3,D1=inf": {
+        "scalar_force_moment": {
+          "lower": "0.0049103621860522476316878",
+          "upper": "0.0050469906076669072325791"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.098458521095387452818329",
+          "upper": "-0.097157388507191256224984"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.00019320609089845675043762",
+          "upper": "-0.00019065286505792755633592"
+        },
+        "direction": "inward"
+      },
+      "D0=D1=inf": {
+        "scalar_force_moment": {
+          "lower": "0.0076781148691977391475456",
+          "upper": "0.0079112908755020866859350"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.095690768412241961302471",
+          "upper": "-0.094293088239356076771628"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.00018777490367938298732043",
+          "upper": "-0.00018503222145227482542395"
+        },
+        "direction": "inward"
+      }
+    },
+    "4": {
+      "D0=3,D1=1/12": {
+        "scalar_force_moment": {
+          "lower": "0.000023812021269900387941777",
+          "upper": "0.000024239137083284337158364"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.010412393169361362825514",
+          "upper": "-0.010227100489090131023332"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.000020432338033060659654439",
+          "upper": "-0.000020068736290568267577327"
+        },
+        "direction": "inward"
+      },
+      "D0=3,D1=3": {
+        "scalar_force_moment": {
+          "lower": "0.00043114220422491352342528",
+          "upper": "0.00043853072696431790296099"
+        },
+        "scalar_minus_6s_tensor": {
+          "lower": "-0.010005062986355945564712",
+          "upper": "-0.0098128088992595015828480"
+        },
+        "outward_acceleration_per_energy_per_radius": {
+          "lower": "-0.000019633030149179830914364",
+          "upper": "-0.000019255767966797066037543"
+        },
+        "direction": "inward"
+      }
+    }
+  },
+  "sha256": {
+    "certify_beta10.py": "6872a075c1328aa31d111cb64484547593c8d2001d3d96e13a75bbd72aced25d",
+    "certify.py": "59cabc0b762cc40c5ccb80f5e59a7f9488b3561bfb186151ef5e5483f8e72a4d",
+    "inherited_convex_stiffness.py": "c8bf7d1f13ac89120d04c0aeec8506cf4ab44ec8de4116192383d3692166a17a"
+  }
+}

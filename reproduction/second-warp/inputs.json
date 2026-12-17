@@ -1,0 +1,27 @@
+{
+  "selected_background": {
+    "X": "1.4107196860610394",
+    "epsilon": "0.02",
+    "beta": ["100", "100"],
+    "A_at_each_endpoint": "1",
+    "interval_length": "1"
+  },
+  "admissibility_only_rejected_epsilon": "0.1",
+  "benchmark_epsilon": "0.01",
+  "stiffnesses": {"soft": ["3", "1/12"], "stiff": ["3", "3"]},
+  "radius": "4",
+  "source": "eternal static positive minimally coupled point worldline on wall 1, empty wall 0, common Killing energy E, first derivative at E=0",
+  "force_conventions": "F(R)=a_R^(1)/(E R), positive outward",
+  "precision_bits": 120,
+  "meshes": [
+    {"stage": 1, "bulk_cells": 1024, "momentum_multiplier": 2},
+    {"stage": 2, "bulk_cells": 2048, "momentum_multiplier": 4},
+    {"stage": 3, "bulk_cells": 4096, "momentum_multiplier": 8}
+  ],
+  "diagnostic_meshes": [
+    {"momentum_cutoff": 32, "panels": 2048, "relative_tolerance": "1e-10", "absolute_tolerance": "1e-12"},
+    {"momentum_cutoff": 48, "panels": 6144, "relative_tolerance": "3e-12", "absolute_tolerance": "3e-14"}
+  ],
+  "source_zip_sha256": "2108eff84c03b04e391a18f211fccd9878fc8bdbf4d81ecef30010d19e94bf47",
+  "supplement_zip_sha256": "4007520d9b7fa69d0186a89690bc8e0c6b5a146df03ef20ccc4938ef64551456"
+}

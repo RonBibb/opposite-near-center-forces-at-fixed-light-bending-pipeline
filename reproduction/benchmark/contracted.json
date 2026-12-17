@@ -1,0 +1,11 @@
+{
+  "strict_unique_first_hard_root_bracket": [
+    "4.375493",
+    "4.451566"
+  ],
+  "strict_opposite_accelerations_for": "0 < R <= 4.375493",
+  "soft_inward_through_R": "893/200",
+  "method": "integration of exact rational endpoints of Arb-enclosed derivative slabs",
+  "checked_force_slabs_excluding_analytic_near_zero": 19,
+  "checked_derivative_slabs_in_root_bracket": 3
+}

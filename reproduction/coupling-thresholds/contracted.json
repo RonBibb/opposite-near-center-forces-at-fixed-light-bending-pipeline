@@ -1,0 +1,13 @@
+{
+  "unit": "0.001 in common beta",
+  "root_bounds": {
+    "center": [
+      91066,
+      91232
+    ],
+    "four": [
+      96326,
+      96632
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "configuration": {
+    "cells": 128,
+    "degree": 17,
+    "lambda_radius": "1e-10",
+    "label": ""
+  },
+  "python_flint": "0.9.0",
+  "N": {
+    "rounded_outward_scaled_by_1e15": [
+      "201000327442984234",
+      "201000327442984235"
+    ],
+    "arb": "arb((0xc900157594e89979aac905f2412e9e58b915, -0x88), (0x112a7d1, -0x60))"
+  },
+  "modes": [
+    {
+      "case": "common",
+      "sector": "tensor",
+      "mode": 1,
+      "inertia_counts": [
+        1,
+        2
+      ],
+      "mass_times_L": {
+        "rounded_outward_scaled_by_1e15": [
+          "141349882023067",
+          "141349882730543"
+        ],
+        "arb": "arb((0x242f81821a112e3, -0x3c), (0xc27822f, -0x3b))"
+      },
+      "amplitude": {
+        "rounded_outward_scaled_by_1e15": [
+          "1337769984154866",
+          "1337770038024563"
+        ],
+        "arb": "arb((0xab3c0c379995bb, -0x37), (0x39d796d1, -0x37))"
+      }
+    },
+    {
+      "case": "soft",
+      "sector": "scalar",
+      "mode": 0,
+      "inertia_counts": [
+        0,
+        1
+      ],
+      "mass_times_L": {
+        "rounded_outward_scaled_by_1e15": [
+          "81423758141291",
+          "81423759369453"
+        ],
+        "arb": "arb((0xa6c17fe7c613b3, -0x3b), (0x151982ef, -0x3b))"
+      },
+      "amplitude": {
+        "rounded_outward_scaled_by_1e15": [
+          "258141444647599",
+          "258141452487884"
+        ],
+        "arb": "arb((0x42158ed7572c0d, -0x38), (0x21ac7bcd, -0x39))"
+      }
+    },
+    {
+      "case": "soft",
+      "sector": "scalar",
+      "mode": 1,
+      "inertia_counts": [
+        1,
+        2
+      ],
+      "mass_times_L": {
+        "rounded_outward_scaled_by_1e15": [
+          "2189787959168958",
+          "2189787959214626"
+        ],
+        "arb": "arb((0x23095f195e74095a3, -0x40), (0x32362df, -0x3d))"
+      },
+      "amplitude": {
+        "rounded_outward_scaled_by_1e15": [
+          "328607329575189",
+          "328607341400584"
+        ],
+        "arb": "arb((0xa83f387e4ad7, -0x31), (0x32ca287d, -0x39))"
+      }
+    },
+    {
+      "case": "stiff",
+      "sector": "scalar",
+      "mode": 0,
+      "inertia_counts": [
+        0,
+        1
+      ],
+      "mass_times_L": {
+        "rounded_outward_scaled_by_1e15": [
+          "403831581874447",
+          "403831582122080"
+        ],
+        "arb": "arb((0x33b0c0d6e3224b3, -0x3b), (0x2208c4a3, -0x3e))"
+      },
+      "amplitude": {
+        "rounded_outward_scaled_by_1e15": [
+          "285749769013042",
+          "285749769421355"
+        ],
+        "arb": "arb((0x249372ccd04f23d, -0x3b), (0x1c0f1c51, -0x3d))"
+      }
+    },
+    {
+      "case": "stiff",
+      "sector": "scalar",
+      "mode": 1,
+      "inertia_counts": [
+        1,
+        2
+      ],
+      "mass_times_L": {
+        "rounded_outward_scaled_by_1e15": [
+          "2304840440554569",
+          "2304840440597958"
+        ],
+        "arb": "arb((0x1270502f562faf105, -0x3f), (0x17da4387, -0x40))"
+      },
+      "amplitude": {
+        "rounded_outward_scaled_by_1e15": [
+          "313078924282142",
+          "313078924858456"
+        ],
+        "arb": "arb((0xa04be17c314c543, -0x3d), (0x279a9db3, -0x3d))"
+      }
+    }
+  ]
+}

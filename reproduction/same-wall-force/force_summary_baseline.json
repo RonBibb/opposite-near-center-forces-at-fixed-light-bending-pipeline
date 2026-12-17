@@ -1,0 +1,65 @@
+{
+  "config": {
+    "elements": 4096,
+    "modes": 48,
+    "shoots": 7,
+    "tolerance": 5e-13,
+    "label": "_baseline",
+    "audit": true
+  },
+  "python": "3.14.4",
+  "numpy": "2.5.1",
+  "scipy": "1.18.0",
+  "benchmark": {
+    "X": 1.4107196860610394,
+    "epsilon": 0.01,
+    "beta": 100.0,
+    "N": 201.00032744298423,
+    "n0": 0.6865067364308801,
+    "n1": 0.8712421452046404,
+    "D": {
+      "soft": [
+        3.0,
+        0.08333333333333333
+      ],
+      "stiff": [
+        3.0,
+        3.0
+      ]
+    }
+  },
+  "limit": {
+    "large_radius": 1,
+    "small_radius": 2.9859603276117554
+  },
+  "sectors": {
+    "soft": {
+      "tensor": {
+        "sum_weight": 1.3465542643572306,
+        "total_weight": 1.346671032573123,
+        "residual_weight": 0.00011676821589245989,
+        "first_omitted_mass_analytic_lower": 147.65482085596256
+      },
+      "scalar": {
+        "sum_weight": 0.6392890057381333,
+        "total_weight": 0.6392892950386323,
+        "residual_weight": 2.8930049900122157e-07,
+        "first_omitted_mass_analytic_lower": 147.65482085596256
+      }
+    },
+    "stiff": {
+      "tensor": {
+        "sum_weight": 1.3465542643572306,
+        "total_weight": 1.346671032573123,
+        "residual_weight": 0.00011676821589245989,
+        "first_omitted_mass_analytic_lower": 147.65482085596256
+      },
+      "scalar": {
+        "sum_weight": 0.6392890058042585,
+        "total_weight": 0.6392892950386323,
+        "residual_weight": 2.89234373784808e-07,
+        "first_omitted_mass_analytic_lower": 147.65482085596256
+      }
+    }
+  }
+}

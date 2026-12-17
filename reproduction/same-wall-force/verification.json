@@ -1,0 +1,18 @@
+{
+  "soft": {
+    "baseline_radial_modes_per_sector": 48,
+    "refined_radial_modes_per_sector": 146,
+    "maximum_corrected_force_difference_between_truncations": 2.197255266622733e-09,
+    "maximum_independent_fem_vs_continuous_shooting_difference": 4.584670865170892e-09,
+    "r_over_L_at_50_percent_of_full_excess": 9.999903157613955,
+    "all_sampled_radii_inside_arb_bounds": 379
+  },
+  "stiff": {
+    "baseline_radial_modes_per_sector": 48,
+    "refined_radial_modes_per_sector": 146,
+    "maximum_corrected_force_difference_between_truncations": 2.1908803660153353e-09,
+    "maximum_independent_fem_vs_continuous_shooting_difference": 4.504785877657014e-09,
+    "r_over_L_at_50_percent_of_full_excess": 7.702915139742364,
+    "all_sampled_radii_inside_arb_bounds": 379
+  }
+}

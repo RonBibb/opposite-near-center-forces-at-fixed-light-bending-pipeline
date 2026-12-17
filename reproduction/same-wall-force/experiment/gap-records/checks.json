@@ -1,0 +1,197 @@
+{
+  "table": {
+    "science_runs": 95,
+    "gap_um": {
+      "count": 95,
+      "min": 46.2,
+      "median": 68.2,
+      "max": 3036.3,
+      "max_abs": 3036.3,
+      "rms": 548.5370839068701
+    },
+    "table_gaps_below_headline_52um": [
+      "run6302",
+      "run6438",
+      "run6791",
+      "run6914",
+      "run6929",
+      "run6932",
+      "run6934",
+      "run6936",
+      "run6939"
+    ],
+    "table_gaps_below_52um_after_diagnostic_shift": [
+      "run6914",
+      "run6932",
+      "run6934"
+    ],
+    "a2_centering_rows": 46,
+    "a3_external_calibration_rows": 33,
+    "science_ids_in_a2": [
+      "run6276",
+      "run6802",
+      "run6804",
+      "run6807",
+      "run6810",
+      "run6813",
+      "run6816",
+      "run6819"
+    ],
+    "science_ids_in_a3": [],
+    "complete_as_run_metrology": 0
+  },
+  "figure": {
+    "bins": 41,
+    "arxiv_display_gap_um": {
+      "count": 41,
+      "min": 50.687592866414256,
+      "median": 135.74828500283274,
+      "max": 3040.4579649777556,
+      "max_abs": 3040.4579649777556,
+      "rms": 831.7494370848298
+    },
+    "aps_minus_arxiv_gap_um": {
+      "count": 41,
+      "min": -0.14379080299704583,
+      "median": -0.006447543880213402,
+      "max": 0.0053969529610640166,
+      "max_abs": 0.14379080299704583,
+      "rms": 0.034802471119769425
+    },
+    "thesis_plot_minus_arxiv_gap_um": {
+      "count": 41,
+      "min": -0.05769356316295671,
+      "median": 0.05766565224959663,
+      "max": 0.06320014325730483,
+      "max_abs": 0.06320014325730483,
+      "rms": 0.053688250582916396
+    },
+    "max_abs_aps_minus_arxiv_torque_fNm": 5.135644666565131e-05,
+    "max_abs_aps_minus_arxiv_error_fNm": 4.252416658085713e-05
+  },
+  "isolated": {
+    "arxiv_minus_table_gap_um": {
+      "count": 16,
+      "min": 4.026549804413378,
+      "median": 4.086027424656962,
+      "max": 4.162104816834926,
+      "max_abs": 4.162104816834926,
+      "rms": 4.0869257520817435
+    },
+    "thesis_figure_minus_table_gap_um": {
+      "count": 16,
+      "min": 4.065269036419181,
+      "median": 4.111280481740778,
+      "max": 4.164195460072506,
+      "max_abs": 4.164195460072506,
+      "rms": 4.1136151697359855
+    },
+    "arxiv_to_table_amplitude_ratio": {
+      "count": 16,
+      "min": 1.0021630480598078,
+      "median": 1.0025972043922156,
+      "max": 1.0028843413677193,
+      "max_abs": 1.0028843413677193,
+      "rms": 1.0025830887579001
+    },
+    "thesis_figure_to_table_amplitude_ratio": {
+      "count": 16,
+      "min": 1.0121508654947677,
+      "median": 1.0123003085668312,
+      "max": 1.0126294939693863,
+      "max_abs": 1.0126294939693863,
+      "rms": 1.0123332822291493
+    }
+  },
+  "partition": {
+    "bin_size_distribution": {
+      "1": 25,
+      "2": 8,
+      "3": 2,
+      "4": 2,
+      "6": 1,
+      "9": 1,
+      "12": 1,
+      "13": 1
+    },
+    "bins_stable_in_all_variants": 41,
+    "bins_same_without_absolute_display_gap": 39,
+    "bins_same_without_absolute_display_gap_or_torque_scale": 39,
+    "arxiv_minus_mean_A1_gap_um": {
+      "count": 41,
+      "min": 4.023807557371086,
+      "median": 4.072442649614061,
+      "max": 4.1621048168348835,
+      "max_abs": 4.1621048168348835,
+      "rms": 4.078228038009216
+    },
+    "arxiv_minus_mean_A1_gap_um_without_absolute_display_gap": {
+      "count": 41,
+      "min": 4.023807557371086,
+      "median": 4.081417898442098,
+      "max": 4.498792459181274,
+      "max_abs": 4.498792459181274,
+      "rms": 4.090142203987257
+    },
+    "thesis_fig_minus_mean_A1_gap_um": {
+      "count": 41,
+      "min": 4.065269036419181,
+      "median": 4.122219382969149,
+      "max": 4.172264831925361,
+      "max_abs": 4.172264831925361,
+      "rms": 4.124352576445403
+    },
+    "error_ratio_minus_one_by_harmonic": {
+      "120": {
+        "count": 41,
+        "min": -0.004005152495267006,
+        "median": 0.00016303905340375735,
+        "max": 0.00904756620542102,
+        "max_abs": 0.00904756620542102,
+        "rms": 0.0023823402508215477
+      },
+      "18": {
+        "count": 41,
+        "min": -0.020567393637020537,
+        "median": -0.0002662537649633645,
+        "max": 0.009599558072350689,
+        "max_abs": 0.020567393637020537,
+        "rms": 0.004781431272509536
+      },
+      "54": {
+        "count": 41,
+        "min": -0.015124885686010114,
+        "median": 0.00033918873765714785,
+        "max": 0.016002894727841,
+        "max_abs": 0.016002894727841,
+        "rms": 0.0055046458928261835
+      }
+    },
+    "torque_difference_in_display_error_units_by_harmonic": {
+      "120": {
+        "count": 41,
+        "min": -0.03165750258840122,
+        "median": 0.0012593583672137426,
+        "max": 1.2414519393046388,
+        "max_abs": 1.2414519393046388,
+        "rms": 0.19515188031990113
+      },
+      "18": {
+        "count": 41,
+        "min": -0.3870205569970894,
+        "median": -0.0022205792897842334,
+        "max": 0.03999574300110093,
+        "max_abs": 0.3870205569970894,
+        "rms": 0.06259705105244699
+      },
+      "54": {
+        "count": 41,
+        "min": -0.12914011222130797,
+        "median": 3.657222186578182e-05,
+        "max": 1.310496313920445,
+        "max_abs": 1.310496313920445,
+        "rms": 0.20742878419088245
+      }
+    }
+  }
+}

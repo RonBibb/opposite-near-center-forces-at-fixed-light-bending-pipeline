@@ -1,0 +1,12 @@
+{
+  "strict_signed_bracket": [
+    "41.2000",
+    "41.3500"
+  ],
+  "root_enclosure": [
+    "41.2367",
+    "41.3240"
+  ],
+  "derivative_boxes": 90,
+  "minimum_derivative_lower_bound": "3.9472781765415021482112E-8"
+}

@@ -1,0 +1,52 @@
+quantity,value,reported_uncertainty,unit,status,source,notes
+x0_first,-0.130,0.004,mm,measured thesis prior,Lee Thesis Table 5.1 and Table 11.3,First display epoch of stages with arbitrary dial zero
+y0_first,-2.138,0.003,mm,measured thesis prior,Lee Thesis Table 5.1 and Table 11.3,First display epoch of stages with arbitrary dial zero
+x0_fit,-0.129,0.003,mm,Newtonian fit,Lee Thesis Table 11.3,Not a science-stage reading
+y0_fit,-2.136,0.003,mm,Newtonian fit,Lee Thesis Table 11.3,Not a science-stage reading
+x0_fig3,-0.102,0.002,mm,measured display example,APS accepted PRL Fig. 3,Figure caption center; full epoch-specific model inputs unverified
+y0_fig3,-2.121,0.002,mm,measured display example,APS accepted PRL Fig. 3,Figure caption center; full epoch-specific model inputs unverified
+s0,13.1,1.4,um,measured thesis prior,Lee Thesis Table 11.3 and Sec. 11.2.4,Screen plus surface epoxy films
+s0_fit,14.1,0.7,um,Newtonian five-parameter fit,Lee Thesis Table 11.3,All-parameter table prints 0.8 uncertainty instead
+epsilon,0.2,0.4,um,measured thesis prior,Lee Thesis Table 11.3,Radial and angular pattern-edge overcut
+epsilon_fit,0.4,0.4,um,Newtonian fit,Lee Thesis Table 11.3,Geometry correction
+gamma_thesis,1.012,0.0047,dimensionless,derived measured calibration prior,Lee Thesis Table 8.1 and Table 11.3,Nominal measured divided by predicted torque; Table 11.3 rounds uncertainty to 0.005
+gamma_thesis_fit,1.010,0.002,dimensionless,Newtonian fit,Lee Thesis Table 11.3,Scale multiplying modeled torque
+gamma_PRL,0.988,0.005,dimensionless,derived measured calibration prior,APS accepted PRL Fig. 2,Predicted divided by nominal measured torque; reciprocal convention
+screen_thickness,9.2,0.5,um,measured,Lee Thesis Sec. 4.1,Nominal foil is 10 um
+epoxy_foil_2,1.3,0.5,um,measured,Lee Thesis Table 4.7,Science pendulum platinum foil
+epoxy_foil_4,2.6,1.2,um,measured,Lee Thesis Table 4.7,Science attractor platinum foil
+gold_coating_each_face,0.1,,um,approximate construction,Lee Thesis Sec. 4.5,With titanium adhesion layer; no separate term documented in s0
+zA,13.5,0.4,um,measured summary,Lee Thesis Sec. 5.7.5 and Table 5.1,Attractor-to-screen baseline; the stage was adjusted once
+pendulum_z_zero_error,,0.8,um,measured uncertainty,Lee Thesis Table 5.1,Zero is time dependent and no universal value is printed
+pendulum_z_zero_drift,0.74,,um/week,reported trend,Lee Thesis Sec. 5.7.6,15 scans and two initial resets
+attractor_z_zero_drift_bound,1.5,,um,reported upper bound,Lee Thesis Sec. 5.7.6,Two full attractor z-scans with monitoring
+attractor_z_meter_systematic_bound,0.5,,um,reported upper bound,Lee Thesis Sec. 10.3.1,4 percent pF-scale discrepancy did not imply a 4 percent gap correction
+rotating_attractor_runout,7.5,1.8,um,measured fixed for five-parameter fit,Lee Thesis Table 5.1 and Table 11.3,Not science-stage radial miscentering
+rotating_attractor_tilt,58,9,urad,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Separate from science-run tilt
+stationary_pendulum_tilt,0,45,urad,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Summary; Sec. 11.2.3 identifies a run-dependent contribution
+glue_density,1.162,0.004,g/cm^3,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Stycast mix characterized separately
+foil4_120_period_thickness,98.58,0.70,um,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Chapter 4 Table 4.1 gives pre-fit metrology independently
+foil4_18_period_thickness,98.62,0.64,um,measured fixed for five-parameter fit,Lee Thesis Table 11.3,The table label says tA19; there are only 18- and 120-fold patterns
+foil2_120_period_thickness,54.33,0.49,um,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Chapter 4 Table 4.1 gives pre-fit metrology independently
+foil2_18_period_thickness,54.13,0.56,um,measured fixed for five-parameter fit,Lee Thesis Table 11.3,Chapter 4 Table 4.1 gives pre-fit metrology independently
+foil4_120_removed_mass_total,1.19856,0.00013,g,measured,Lee Thesis Table 4.2,Table 11.3 repeats value but labels mg
+foil4_18_removed_mass_total,0.40955,0.00010,g,measured,Lee Thesis Table 4.2,Table 11.3 repeats value but labels mg
+foil2_120_removed_mass_total,0.65749,0.00013,g,measured,Lee Thesis Table 4.2,Table 11.3 repeats value but labels mg
+foil2_18_removed_mass_total,0.22402,0.00008,g,measured,Lee Thesis Table 4.2,Table 11.3 repeats value but labels mg
+phase_120,51.77131,0.00079,deg,fitted global phase,Lee Thesis Table 11.1,In-phase projection
+phase_18,51.77225,0.00380,deg,fitted global phase,Lee Thesis Table 11.1,In-phase projection
+phase_54,51.79217,0.01040,deg,fitted global phase,Lee Thesis Table 11.1,In-phase projection
+relative_pattern_phase,51.77146,0.00077,deg,fitted global phase,Lee Thesis Table 11.1,Weighted common orientation
+external_scale_torque_nominal_measured,2.137,0.009,fNm,measured processed external calibration,APS accepted PRL Fig. 2,After nominal angle conversion
+external_scale_torque_expected,2.112,0.005,fNm,predicted external Newtonian calibration,APS accepted PRL Fig. 2,Position and mass errors
+external_inner_sphere_mass,0.00048159,0.00000010,kg,measured,Lee Thesis Table 8.1,Sphere mass used in global prediction
+external_outer_sphere_mass,1.1366,0.0014,kg,measured,Lee Thesis Table 8.1,Sphere mass used in global prediction
+external_inner_ring_radius,0.01648,0.000011,m,measured,Lee Thesis Table 8.1,Bolt circle radius
+external_outer_ring_radius,0.1905,0.000060,m,measured,Lee Thesis Table 8.1,Outer radius of centers
+external_radial_misalignment,0.00678,0.000168,m,measured,Lee Thesis Table 8.1,External platform not science-stage x or y
+external_vertical_misalignment,0.00365,0.000531,m,measured,Lee Thesis Table 8.1,External platform not science-stage z
+external_tray_tilt,0.00787,0.0000525,rad,measured,Lee Thesis Table 8.1,External platform
+external_tray_runout,0.00044,0.00001,m,measured,Lee Thesis Table 8.1,External platform
+external_inner_sphere_diameter_predecessor,0.25,,inch,predecessor apparatus (conditional for Lee),Cook Thesis Sec. 6.4.1,Cook reports aluminum; later specimen diameter not verified
+external_outer_sphere_diameter_predecessor,2.5,,inch,predecessor apparatus (conditional for Lee),Cook Thesis Sec. 6.4.1,Cook reports brass; later specimen diameter not verified
+magnetic_correction_example_120,0.0165,0.0054,fNm,measured systematic example,APS accepted PRL Fig. 4,Approximate 72-um configuration not per-run correction

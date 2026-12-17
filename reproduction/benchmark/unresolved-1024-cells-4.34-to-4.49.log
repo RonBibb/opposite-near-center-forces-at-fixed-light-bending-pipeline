@@ -1,0 +1,14 @@
+Computed 5693 outward-rounded momentum nodes.
+Near zero: [{'lower': '-0.0000024748349153287747766883', 'upper': '-0.0000022805575271518747867304'}, {'lower': '3.3783395735819226548960E-7', 'upper': '6.9412147773372339590174E-7'}]
+Root lower endpoint: [{'lower': '-3.6291968184145465414494E-7', 'upper': '-3.5773258553341994314413E-7'}, {'lower': '-3.9103462989073469025295E-11', 'upper': '7.2237386841486090334638E-9'}]
+Root upper endpoint: [{'lower': '-3.4643578250139578465005E-7', 'upper': '-3.4137757487086967209742E-7'}, {'lower': '-7.0881740592195255640515E-9', 'upper': '-6.7692390989975454479145E-11'}]
+Hard derivative on root slab: {'lower': '-5.4104497836835910994496E-8', 'upper': '-4.1672185476691495785843E-8'}
+Traceback (most recent call last):
+  File "certify.py", line 312, in <module>
+    main()
+    ~~~~^^
+  File "certify.py", line 274, in main
+    ranges = cover(args, evaluate, global_second, global_third)
+  File "certify.py", line 219, in cover
+    raise ArithmeticError("root bracket or uniqueness sign check failed")
+ArithmeticError: root bracket or uniqueness sign check failed

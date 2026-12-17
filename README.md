@@ -1,8 +1,10 @@
 # Opposite near-center forces at fixed light bending
 
-Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. Read the [preprint](manuscript/paper-g-preprint.pdf) or inspect its [two-wall stiffness map](manuscript/two-wall-curvature-map.pdf). The benchmark and stiffness computations test the static, first-order response.
+Public reproducibility repository for Ronald Bibb’s study of a prescribed positive point source across a stabilized gravitational interval. Read the [first-edition preprint](manuscript/paper-g-preprint.pdf) or inspect its [two-wall stiffness map](manuscript/two-wall-curvature-map.pdf). The benchmark and stiffness computations test the static, first-order response.
 
-Preprint DOI [10.5281/zenodo.24831043](https://doi.org/10.5281/zenodo.24831043).
+The [expanded reproduction files](reproduction/README.md) include the finite-radius, coupling-threshold, second-warp and visible-wall calculations for the revised edition, reserved DOI [10.5281/zenodo.25334032](https://doi.org/10.5281/zenodo.25334032).
+
+Published first-edition preprint DOI [10.5281/zenodo.24831043](https://doi.org/10.5281/zenodo.24831043).
 
 ## Reproduce the numerical certificates
 
